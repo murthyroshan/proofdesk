@@ -1,7 +1,7 @@
 # ProofDesk — Labeling Guide (for teammates, ~1.5 h)
 
 **Goal:** create the "answer key" we test the AI against. Two people label the SAME items **independently**
-(don't discuss until both are done). We then measure how often you agree, and a faculty member settles disagreements.
+(don't discuss until both are done). We then measure how often you agree, and a third reviewer settles disagreements.
 
 **Rules**
 - Label only what you can SEE in the document. Don't guess.
